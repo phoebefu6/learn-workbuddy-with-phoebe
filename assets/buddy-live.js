@@ -157,7 +157,7 @@
       title: "Task: \"Weekly sales briefing for Monday 9am.\"",
       build: function (on) {
         if (!on.goal) {
-          return { verdict: { ok: false, note: "A vague instruction is a draw ticket. The agent executed perfectly - toward a goal it had to invent." },
+          return { verdict: { ok: false, note: "A vague instruction leaves the result to chance. The agent executed perfectly - toward a goal it had to invent." },
             steps: [
               s("user", "INSTRUCTION", "\"Give me a briefing about sales.\""),
               s("plan", "UNDERSTAND (guessing)", "No audience, no scope, no timeframe. I will brief on... the global tea market, probably?"),
